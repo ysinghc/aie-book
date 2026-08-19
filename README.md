@@ -137,4 +137,3 @@ Chip Huyen, *AI Engineering*. O'Reilly Media, 2025.
         title = {{AI Engineering}},  
         year = {2025}  
     }
- [mirror-test-sync]
